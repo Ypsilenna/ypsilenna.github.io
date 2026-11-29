@@ -335,7 +335,7 @@ The girl approached him in anticipation.
 
 He opened the door, and she saw what he did to the room.
 
-"I am not sure if you will like it," he said. "I don't know what children like, but I bought you some toys. They aren't as pretty as the ones you had in the castle, but I got them thinking about you."
+"I am not sure if you will like it," he said. "I don't know what children enjoy, but I bought you some toys. They aren't as pretty as the ones you had in the castle, but I got them thinking about you."
 
 Omikraya saw everything he bought her and jumped from joy. She hugged him tightly.
 
