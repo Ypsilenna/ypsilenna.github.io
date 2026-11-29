@@ -294,13 +294,13 @@ The hermit cleared their throat.
 
 "How so?" Lusstoni asked.
 
-"You see, many tried to do it before us," Ivi explained. "They tried to make a tool to destroy the artifact permanently, but the problem is that the moment the core touches your skin, it changes something in you. Whoever attempted to destroy it was altered by its magic and stopped desiring its demise."
+"You see, many attempted to do it before us," Ivi explained. "They tried to create a tool to permanently destroy the artifact, but the problem is that the moment the core touches your skin, it changes something in you. Certain daredevils tried to protect themselves from its dark influence only to find out they would need a gauntlet made of a precious metal such as gold or silver. Whoever attempted to destroy the core without one was altered by its magic and stopped desiring its demise. Alas, the king locked all the riches in his royal treasury and destroyed the six keys required to open it."
 
-Lusstoni grimaced. He had the feeling that getting out of this place was close to impossible. He really thought the person in front of him had a good plan. He didn't want to stay there forever.
+Lusstoni grimaced. He had the feeling that getting out of this place was close to impossible. He really thought the person in front of him had a viable plan. He didn't want to stay there forever.
 
 "So... what are we supposed to do?" he asked.
 
-"We could transfer the power of the core to another vessel," Ivi answered. "There are purple crystals growing out of the ground like plants. Seek the biggest one you can find, then get a tool that would allow you to harvest it."
+"It seems like you already own a golden gauntlet. With its help we could transfer the power of the core to another vessel," Ivi answered. "There are purple crystals growing out of the ground like plants. Seek the biggest one you can find, then get a tool that would allow you to harvest it."
 
 "Why would I do that?"
 
