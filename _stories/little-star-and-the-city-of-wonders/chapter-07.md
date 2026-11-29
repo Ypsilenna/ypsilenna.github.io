@@ -12,6 +12,7 @@ ogimage: /static/image/stories/LSCW-cover.webp
 ogdesc: In which Lusstoni doesn't recognize himself.
 summary: /stories/little-star-and-the-city-of-wonders/summary
 previousURL: /stories/little-star-and-the-city-of-wonders/chapter-06.html
+nextURL: /stories/little-star-and-the-city-of-wonders/chapter-08.html
 ---
 Standing among scattered tools and oily pieces of cloth, Lusstoni was making sure that his airship was ready to depart to Norath. He didn't expect to be this happy about going back home. Crescent Moon Isle gave him a real lesson about life.
 
