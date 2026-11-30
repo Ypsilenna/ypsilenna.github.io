@@ -273,7 +273,6 @@ The woman on the other side of the office stirred the coffee in her mug and look
 
 <br><br>
 
-
 Lusstoni and Omikraya found themselves on the lively street in front of the adoption center. The girl got excited when she saw a wooden cab pulled by a horse. If the man cared a little more about good manners, he would have told her to quit pointing at things.
 
 Lusstoni was silent.
