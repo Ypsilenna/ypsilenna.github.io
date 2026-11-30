@@ -217,7 +217,7 @@ Once the examination was done, one of the nurses walked her back to Ilenoel and 
 
 The woman read them, nodded, and smiled at Omikraya.
 
-"Everything is alight," she said and gently guided the girl to the room next to the entrance of the building. "Wait here; I will return for you."
+"Everything is alright," she said and gently guided the girl to the room next to the entrance of the building. "Wait here; I will return for you."
 
 They entered the room together, but Ienoel left, shutting the door behind her firmly.
 
