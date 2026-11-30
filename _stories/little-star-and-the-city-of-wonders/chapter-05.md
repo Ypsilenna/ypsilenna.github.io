@@ -370,7 +370,7 @@ The man found a small road between the bushes and arrived at the crevice. He loo
 
 They ran back as quickly as Lusstoni's leg allowed them to. Lucky them, the king was still too busy to acknowledge them.
 
-
+<br><br>
 
 The sun was setting when they finally arrived at the airship. Lusstoni gave Omikraya some beans before sending her to sleep. He was surprised she didn't complain. Poor thing must have really been scarred from seeing Ivi's fish stash.
 
