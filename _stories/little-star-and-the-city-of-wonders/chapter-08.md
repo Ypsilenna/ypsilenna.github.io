@@ -271,7 +271,7 @@ The woman on the other side of the office stirred the coffee in her mug and look
 
 "I may," Ienoel said smugly. "He will need all the help he can get, and the girl will need a mother."
 
-
+<br><br>
 
 
 Lusstoni and Omikraya found themselves on the lively street in front of the adoption center. The girl got excited when she saw a wooden cab pulled by a horse. If the man cared a little more about good manners, he would have told her to quit pointing at things.
@@ -377,7 +377,7 @@ Omikraya nodded and tried to calm down, although the volcano of her energy was s
 The man left the room, but this time she didn't feel alone. She stroked her new plush toy. The fabric was so soft that she rested her face on it as if it were a pillow.
 
 Things started to be good again. Despite everything.
-
+<br><br>
 
 
 
