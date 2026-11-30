@@ -213,7 +213,7 @@ The kind nurses and teachers greeted her. She went through a physical examinatio
 
 Omikraya strangely felt much better surrounded by adults than she did with other children.
 
-Once the examination was done, one of the nurses walked her back to Ilenoel and handed the woman some documents.
+Once the examination was done, one of the nurses walked her back to Ienoel and handed the woman some documents.
 
 The woman read them, nodded, and smiled at Omikraya.
 
