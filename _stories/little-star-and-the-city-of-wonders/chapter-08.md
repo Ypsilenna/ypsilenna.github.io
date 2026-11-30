@@ -376,9 +376,8 @@ Omikraya nodded and tried to calm down, although the volcano of her energy was s
 The man left the room, but this time she didn't feel alone. She stroked her new plush toy. The fabric was so soft that she rested her face on it as if it were a pillow.
 
 Things started to be good again. Despite everything.
+
 <br><br>
-
-
 
 The day had finally come when Omikraya was ready to start her education. Lusstoni took her in front of the school where she would be tutored.
 
