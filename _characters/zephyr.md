@@ -11,7 +11,6 @@ active: yes
 role: Deuteragonist
 ---
   <div class="page-wrapper">
-<br>  
 <div class="alert alert-danger" role="alert">
  <b>Note:</b> This character's profile contains marked spoilers. Don't say I didn't warn you.
 </div>

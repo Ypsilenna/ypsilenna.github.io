@@ -9,8 +9,7 @@ alt: ""
 series: When You're Evil
 active: yes
 role: Protagonist
----
-<br>  
+--- 
 <div class="alert alert-warning" role="alert">
  <b>Work in progress.</b> This character is from a future project and their lore may change.
 </div>

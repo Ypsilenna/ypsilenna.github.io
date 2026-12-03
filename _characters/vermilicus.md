@@ -10,7 +10,6 @@ alt: "Portrait of an elf with his eyes closed."
 active: no
 Series: When Youre Evil
 ---
-<br>  
 <div class="alert alert-warning" role="alert">
  <b>Work in progress.</b> This character's profile is incomplete.
 </div>

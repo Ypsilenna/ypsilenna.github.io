@@ -10,8 +10,7 @@ series: Little Star and the City of Wonders
 active: yes
 role: Protagonist
 ---
-  <div class="page-wrapper">
-<br>  
+  <div class="page-wrapper"> 
 <div class="alert alert-success" role="alert">
  <b>Note:</b> This character is from an ongoing series, and their entry will not contain spoilers until the project comes to an end.
 </div>

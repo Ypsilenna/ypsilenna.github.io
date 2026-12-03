@@ -11,7 +11,6 @@ active: yes
 role: Deuteragonist
 ---
   <div class="page-wrapper">
-<br>  
 <div class="alert alert-success" role="alert">
  <b>Note:</b> This character is from an ongoing series, and their entry will not contain spoilers until the project comes to an end.
 </div>

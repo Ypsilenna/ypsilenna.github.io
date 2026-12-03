@@ -7,8 +7,7 @@ tags: [incomplete]
 avatar: /static/image/thumbnails/characters/coralie.webp
 series: N/A
 active: no
----
-<br>  
+---  
 <div class="alert alert-warning" role="alert">
  <b>Work in progress.</b> This character's profile is incomplete.
 </div>

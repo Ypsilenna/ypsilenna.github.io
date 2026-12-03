@@ -9,7 +9,6 @@ alt: ""
 series: To Be Announced
 active: yes
 ---
-<br>  
 <div class="alert alert-warning" role="alert">
  <b>Work in progress.</b> This character is from a future project and their lore may change.
 </div>
