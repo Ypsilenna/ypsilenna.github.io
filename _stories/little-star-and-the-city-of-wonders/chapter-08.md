@@ -57,7 +57,7 @@ The main room was spacious and partially lined with teal-colored tiles. The floo
 
 Lusstoni walked toward the lady sitting behind the desk.
 
-It was a young woman with curly blond hair gathered on the back of her head in a messy bun. She looked at the man.
+It was a young woman with curly blond hair gathered on the back of her head in a messy bun. She glanced at the man from above a pile of documents. While her face looked rather average, her long eyelashes really grabbed Lusstoni's attention. It wasn't every day that he saw ones like these.
 
 "Welcome! You're Mister Lusstoni, I take it?" she asked.
 
@@ -67,17 +67,17 @@ The man nodded and handed her his documents.
 
 Lusstoni approached the shelf and reached for one of the papers, but for one second he froze and took another document. He sat by the table next to the window and carefully filled the form with ink. His hand was shaking.
 
-Omikraya watched him double-check his writing, mumble something under his breath, and then give the document to the worker at the desk.
+Omikraya watched him double-check his writing, mumble something under his breath, and then give the document to the clerk at the desk.
 
 The woman grabbed the paper and read it carefully.
 
-"Well, that changes the situation," she said. "We will keep her for observation, and another worker will visit your house for an inspection. Please, return tomorrow at noon."
+"Well, that changes the situation," she said. "We will keep her for observation, and one of our people will visit your house for an inspection. Please, return tomorrow at noon."
 
 Lusstoni nodded and left the room without looking at Omikraya.
 
 "Toni, don't leave me here!" the girl shouted, her voice trembling. "Please!"
 
-"Don't worry, he will come back," the worker said. "Sit down next to me."
+"Don't worry, he will come back," the clerk said. "Sit down next to me."
 
 Omikraya took a seat by her side without changing her upset expression.
 
@@ -85,7 +85,7 @@ Omikraya took a seat by her side without changing her upset expression.
 
 "Yes, he is my best friend," Omikraya said and wiped her eye.
 
-"I am Ienoel," the worker said with a smile. "You are Omikraya, right?"
+"I am Ienoel," the clerk said with a smile. "You are Omikraya, right?"
 
 The girl nodded.
 
@@ -133,7 +133,7 @@ Ienoel got up and gestured at Omikraya.
 
 "Good, follow me, then."
 
-The girl followed the worker into the wide corridor sealed behind the old wooden door beside her desk. The walls were painted yellow and covered in paintings of animals and fantastic creatures, although in some strange way they didn't look joyful at all.
+The girl followed the clerk into the wide corridor sealed behind the old wooden door beside her desk. The walls were painted yellow and covered in paintings of animals and fantastic creatures, although in some strange way they didn't look joyful at all.
 
 They passed countless doors. Omikraya felt scared and betrayed. She tailed Ienoel like a lost duckling, nearly crashing into her when the woman stopped at one of the doors and opened it with a loud squeak.
 
@@ -213,11 +213,11 @@ The kind nurses and teachers greeted her. She went through a physical examinatio
 
 Omikraya strangely felt much better surrounded by adults than she did with other children.
 
-Once the examination was done, one of the nurses walked her back to Ilenoel and handed the woman some documents.
+Once the examination was done, one of the nurses walked her back to Ienoel and handed the woman some documents.
 
 The woman read them, nodded, and smiled at Omikraya.
 
-"Everything is alight," she said and gently guided the girl to the room next to the entrance of the building. "Wait here; I will return for you."
+"Everything is alright," she said and gently guided the girl to the room next to the entrance of the building. "Wait here; I will return for you."
 
 They entered the room together, but Ienoel left, shutting the door behind her firmly.
 
@@ -270,6 +270,8 @@ The woman on the other side of the office stirred the coffee in her mug and look
 "Like you have a chance with him," the other woman laughed with a raspy voice.
 
 "I may," Ienoel said smugly. "He will need all the help he can get, and the girl will need a mother."
+
+<br><br>
 
 Lusstoni and Omikraya found themselves on the lively street in front of the adoption center. The girl got excited when she saw a wooden cab pulled by a horse. If the man cared a little more about good manners, he would have told her to quit pointing at things.
 
@@ -335,7 +337,7 @@ The girl approached him in anticipation.
 
 He opened the door, and she saw what he did to the room.
 
-"I am not sure if you will like it," he said. "I don't know what children like, but I bought you some toys. They aren't as pretty as the ones you had in the castle, but I got them thinking about you."
+"I am not sure if you will like it," he said. "I don't know what children enjoy, but I bought you some toys. They aren't as pretty as the ones you had in the castle, but I got them thinking about you."
 
 Omikraya saw everything he bought her and jumped from joy. She hugged him tightly.
 
@@ -374,6 +376,8 @@ Omikraya nodded and tried to calm down, although the volcano of her energy was s
 The man left the room, but this time she didn't feel alone. She stroked her new plush toy. The fabric was so soft that she rested her face on it as if it were a pillow.
 
 Things started to be good again. Despite everything.
+
+<br><br>
 
 The day had finally come when Omikraya was ready to start her education. Lusstoni took her in front of the school where she would be tutored.
 

@@ -153,8 +153,7 @@ Finally alone, Lusstoni sat on the boulder in front of the airship and grabbed a
 
 _I've felt enough today,_ he thought, and lit a cigarette with a match. _Let's not do it again anytime soon._
 
-
-
+<br><br>
 
 Lusstoni was in the bedchamber attempting to button his shirt with only his right hand. The morning sun illuminated the room, which annoyed him slightly. How dare it shine when he didn't wish to see it?
 

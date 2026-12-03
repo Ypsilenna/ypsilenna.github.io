@@ -108,7 +108,7 @@ Lusstoni's mother and father cared a lot about the way others perceived them. Th
 
 Both of his parents got up from their chairs and left him alone in the room.
 
-
+<br><br>
 
 It had been eight years ever since these events happened, but Lusstoni had been reliving them vividly in his head every single day. He never got over Caermirella and still hoped she would return to him, even after all this time, after all he had done.
 
