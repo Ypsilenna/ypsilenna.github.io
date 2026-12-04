@@ -13,7 +13,11 @@ ogdesc: In which Lusstoni gives Omikraya something important.
 summary: /stories/little-star-and-the-city-of-wonders/summary
 previousURL: /stories/little-star-and-the-city-of-wonders/chapter-07.html
 ---
-Norath hovered above the wasteland like a beautiful crown on the skull of a dead king. Like a gemstone on a medallion, the construction, built by the most brilliant minds of the Norathians, encircled the city in the firmest grasp known to man. Or at least that's what was believed until that fateful morning when Lusstoni learned he had brought there something even stronger.
+The city of Norath hovered above the wasteland, looking like a gleaming crown on the skull of a dead king. Beautiful, yet grim.
+
+The Norathians's most brilliant minds collaborated to construct a structure that lodged the city like a pendant setting. For the longest time it was believed to be the firmest grip known to man. The residents never imagined that there would come a day when something would overshadow their beloved structure.
+
+That fateful morning, Lusstoni was the first one to witness something stronger…
 
 "Omikraya, let go!" the man shouted. "We are going to be late to the adoption center!"
 
