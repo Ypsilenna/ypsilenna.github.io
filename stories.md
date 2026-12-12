@@ -7,8 +7,10 @@ ogdesc: A list of stories authored by Ypsilenna.
 <h1 class="title">{{ page.title }}<a href="/feed.xml" title="Subscribe via RSS"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-rss-fill" viewBox="0 0 16 16">
   <path d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2zm1.5 2.5c5.523 0 10 4.477 10 10a1 1 0 1 1-2 0 8 8 0 0 0-8-8 1 1 0 0 1 0-2m0 4a6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1 0-2m.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/>
 </svg></a></h1>
-<div class="novel-container"><div class="alert alert-info" role="alert">All the projects below belong to me. Don't copy, repost or use them for AI training.<br>
-  <b>Disclaimer:</b> Remember to check the ratings/content warnings before reading my stories.
+<div class="disclaimer-imgTXT"><div class="alert alert-info" role="alert"><center><i>Welcome, weary traveler!</i></center><br><small><img src="/static/image/manny-disclaimer.webp" class="disclaimer-img">
+<b>Court of Gloomvale</b> is a sanctuary, so there will be no blinking banners, annoying popups, or shady UI elements designed for grabbing your attention. It's only you and my collections of stories. They are written how I feel they should be; not optimized for sales and with no generative AI used. I tried to make the reading experience as comfortable as I could; you will see the estimated reading times, flags, and age ratings on each chapter. There is also a toggleable dark mode button, so grab some tea and make yourself at home!<br><br>
+
+<center><b>Disclaimer:</b> All the projects below belong to me. Don't copy, repost, or use them for AI training.</center></small>
 </div></div>
 
 <h2 class="title" id="literature"> Literature</h2>
