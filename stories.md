@@ -48,7 +48,7 @@ ogdesc: A list of stories authored by Ypsilenna.
           <b>Genre:</b> Fantasy<br>
           <b>Rating:</b> 16+<br>
           <b>Content Warnings:</b> TBA<br>
-        <b>Synopsis:</b> Echoes from Eternal Gardens is a collection of short stories about those have passed away. Each chapter describes the last journey of at least one character from another novel and their fate in the afterlife.<br><br>
+        <b>Synopsis:</b> Echoes from Eternal Gardens is a collection of short stories about those who have passed away. Each chapter describes the last journey of at least one character from another novel and their fate in the afterlife.<br><br>
 <small><b>Note:</b> This collection has no set length or update schedule. There is no continuity between chapters, so you don't have to wait for it to be completed if you want to fully experience everything it has to offer.</small>
         <br>
           <p style="text-align: right"><b><a href="/stories/echoes-from-eternal-gardens/summary"><button class="button button-stories">Read here <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
