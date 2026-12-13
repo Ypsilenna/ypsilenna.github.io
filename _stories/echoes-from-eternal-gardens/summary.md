@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 'Echoes from Eternal Gardens - Summary'
-ogimage: /static/image/stories/tsq-2026-cover.webp
+ogimage: /static/image/stories/echoes-cover.webp
 ogdesc: It is a collection of shirt stories about those who departed from this world.
 ---
   <div class="return-link"><a href="/stories"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
@@ -16,7 +16,7 @@ ogdesc: It is a collection of shirt stories about those who departed from this w
 <b>Note:</b> This collection has no set length or update schedule. There is no continuity between chapters, so you don't have to wait for it to be completed if you want to fully experience everything it has to offer.
 
           </div>
-    <div><img src="/static/image/stories/coming-soon.webp" title="Echoes from Eternal Gardens cover image."></div>
+    <div><img src="/static/image/stories/echoes-cover.webp" title="Echoes from Eternal Gardens cover image."></div>
 <hr>
 <h2 class="title">Chapters</h2>
 <ul>
