@@ -1,10 +1,10 @@
 ---
-layout: page
 title: Subscribe
 ogimage: /static/image/blank.png
 ogdesc: Learn how to subscribe to Ypsilenna.art
+layout: redirection
 permalink: /subscribe
-destination: /feed.xml
+redirect: /feed.xml
 ---
 <div class="novel-container"><br>You will need to use an RSS reader to <a href="/feed.xml">subscribe</a> to this website.
 <br>
