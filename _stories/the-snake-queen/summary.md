@@ -10,7 +10,7 @@ ogdesc: It is a story of an unknown priestess who tries to make a pact with one 
 <div class="novel-container"><div class="novel-left-sidebar">
     <div>  <h2>The Snake Queen</h2><br>
           <b>Genre:</b> Fantasy Dramedy<br>
-        <b>Rating:</b> 16+<br>    
+        <b>Rating:</b> <span class="badge badge-16">16+</span><br>    
         <b>Content warnings:</b> Violence, Death, Suggestive Themes, Light Alcohol/Tobacco Use, Trauma<br>
         <b>Length:</b> ~50k words<br>
         <b>Status:</b> Completed {% include progress.html tag="The Snake Queen" total=14 %}

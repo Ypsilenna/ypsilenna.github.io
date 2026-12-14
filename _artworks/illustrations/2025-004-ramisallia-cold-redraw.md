@@ -11,5 +11,11 @@ stamp: 9929
 alt: 'Digital artwork of a female elf admiring snow.'
 ogimage: /static/image/thumbnails/optimized/2025-004.webp
 ogdesc: Another redraw of a super old drawing. 
+predraw: /static/image/old/ramis-old.webp
+redraw: /static/image/artworks/optimized/2025-004.webp
 ---
 Another redraw of a super old drawing. 
+
+Comparison:
+
+{% include comparison-tall.html %}

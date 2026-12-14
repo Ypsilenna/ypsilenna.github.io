@@ -1,26 +1,24 @@
 ---
-layout: default
+layout: 404
 ogimage: /static/image/blank.png
 ogdesc: Not found
 ---
-
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    min-width: 200px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+<div class="rsg-game-container">
+  <h1 class="rsg-title">404 – Page not found</h1>
+  <p id="rsgInstructions" class="rsg-instructions">Well, if you can't find it, could you help Feng find some biped food?<br><small>
+      <div class="return-link-snake"><a href="/"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+            fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+            <path
+              d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
+          </svg><small>Nah, take me back</small></a></div>
+    </small></p>
+  <div class="rsg-info-bar">
+    <div class="rsg-score-display">Food: <span id="rsgScore">0</span></div>
+    <div class="rsg-high-score-display">High Score: <span id="rsgHighScore">0</span></div>
+  </div>
+  <canvas id="rsgGameCanvas"></canvas>
+  <button id="rsgStartButton" class="rsg-button">Start Game</button>
+  <p id="rsgInstructions" class="rsg-instructions">Use Arrow Keys or WASD to control the snake.</p>
+  <p id="rsgGameOverMessage" class="rsg-game-over-message" style="display:none;">Game Over!</p>
 </div>
+<script src="/static/js/snake.js"></script>

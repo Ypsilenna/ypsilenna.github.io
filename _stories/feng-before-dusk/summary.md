@@ -10,7 +10,7 @@ ogdesc: Feng&#58; Before Dusk is a spin-off mini-comic series based on The Snake
 <div class="novel-container"><div class="novel-left-sidebar">
     <div>  <h2>Feng: Before Dusk</h2><br>
         <b>Genre:</b> Slice-of-life Comedy<br>
-        <b>Rating:</b> 13+<br>    
+        <b>Rating:</b> <span class="badge badge-13">13+</span><br>    
         <b>Content warnings:</b> N/A<br>
         <b>Status:</b> Ongoing<br>
         <b>Synopsis:</b> Feng: Before Dusk is a spin-off mini-comic series based on The Snake Queen. <br>

@@ -10,7 +10,7 @@ ogdesc: Lusstoni was just a wounded man who one day decided to leave everything 
 <div class="novel-container"><div class="novel-left-sidebar">
     <div>  <h2>Little Star and the City of Wonders</h2><br>
           <b>Genre:</b> Fantasy Dramedy<br>
-        <b>Rating:</b> 16+<br>    
+        <b>Rating:</b> <span class="badge badge-16">16+</span><br>    
         <b>Content warnings:</b> Violence, Death, Alcohol/Tobacco Use, Trauma<br>
                   <b>Status:</b> In progress {% include progress.html tag="Little Star and the City of Wonders" total=9 %}
           <b>Synopsis:</b> Lusstoni was just a wounded man who one day decided to leave everything behind and depart on a journey to forget about the pain. Everything was going according to the plan for about five minutes until a child adopted him against his will.<br>

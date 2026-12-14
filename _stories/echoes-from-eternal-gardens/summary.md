@@ -10,7 +10,7 @@ ogdesc: It is a collection of shirt stories about those who departed from this w
 <div class="novel-container"><div class="novel-left-sidebar">
     <div>  <h2>Echoes from Eternal Gardens</h2><br>
           <b>Genre:</b> Fantasy<br>
-        <b>Rating:</b> 16+<br>    
+        <b>Rating:</b> <span class="badge badge-16">16+</span><br>    
         <b>Content warnings:</b> TBA<br>
         <b>Synopsis:</b> Echoes from Eternal Gardens is a collection of short stories about those who have passed away. Each chapter describes the last journey of at least one character from another novel and their fate in the afterlife.<br><br>
 <b>Note:</b> This collection has no set length or update schedule. There is no continuity between chapters, so you don't have to wait for it to be completed if you want to fully experience everything it has to offer.

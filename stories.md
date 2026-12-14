@@ -18,7 +18,7 @@ ogdesc: A list of stories authored by Ypsilenna.
   <div class="story-cont"><a href="/stories/the-snake-queen/summary"><img src="/static/image/stories/tsq-2026-cover.webp" class="story-img" alt="The Snake Queen cover image."></a>
     <b>Title:</b> The Snake Queen<br>
           <b>Genre:</b> Fantasy Dramedy<br>
-          <b>Rating:</b> 16+<br>
+          <b>Rating:</b> <span class="badge badge-16">16+</span><br>
           <b>Content Warnings:</b> Violence, Death, Suggestive Themes, Light Alcohol/Tobacco Use, Trauma<br>
           <b>Length:</b> ~50k words<br>
           <b>Status:</b> Completed {% include progress.html tag="The Snake Queen" total=14 %}
@@ -30,7 +30,7 @@ ogdesc: A list of stories authored by Ypsilenna.
   <div class="story-cont"><a href="/stories/little-star-and-the-city-of-wonders/summary"><img src="/static/image/stories/LSCW-cover.webp" class="story-img" alt="Little Star and the City of Wonders cover image."></a>
   <b>Title:</b> Little Star and the City of Wonders<br>
           <b>Genre:</b> Fantasy Dramedy<br>
-          <b>Rating:</b> 16+<br>
+          <b>Rating:</b> <span class="badge badge-16">16+</span><br>
           <b>Content Warnings:</b> Violence, Death, Alcohol/Tobacco Use, Trauma<br>
           <b>Status:</b> Ongoing {% include progress.html tag="Little Star and the City of Wonders" total=9 %}
           <b>Synopsis:</b> Lusstoni was just a wounded man who one day decided to leave everything behind and depart on a journey to forget about the pain. Everything was going according to the plan for about five minutes until a child adopted him against his will.
@@ -42,7 +42,7 @@ ogdesc: A list of stories authored by Ypsilenna.
   <div class="story-cont"><a href="/stories/echoes-from-eternal-gardens/summary"><img src="/static/image/stories/echoes-cover.webp" class="story-img" alt="Little Star and the City of Wonders cover image."></a>
   <b>Title:</b> Echoes from Eternal Gardens<br>
           <b>Genre:</b> Fantasy<br>
-          <b>Rating:</b> 16+<br>
+          <b>Rating:</b> <span class="badge badge-16">16+</span><br>
           <b>Content Warnings:</b> TBA<br>
         <b>Synopsis:</b> Echoes from Eternal Gardens is a collection of short stories about those who have passed away. Each chapter describes the last journey of at least one character from another novel and their fate in the afterlife.<br><br>
 <small><b>Note:</b> This collection has no set length or update schedule. There is no continuity between chapters, so you don't have to wait for it to be completed if you want to fully experience everything it has to offer.</small>
@@ -57,7 +57,7 @@ ogdesc: A list of stories authored by Ypsilenna.
   </a>
   <b>Title:</b> Feng: Before Dusk<br>
           <b>Genre:</b> Slice-of-life Comedy<br>
-          <b>Rating:</b> 13+<br>
+          <b>Rating:</b> <span class="badge badge-13">13+</span><br>
           <b>Content Warnings:</b> N/A<br>
           <b>Status:</b> Ongoing<br>
           <b>Synopsis:</b> Feng: Before Dusk is a spin-off mini-comic series based on The Snake Queen.<br>
