@@ -21,9 +21,7 @@ ogdesc: A list of stories authored by Ypsilenna.
           <b>Rating:</b> 16+<br>
           <b>Content Warnings:</b> Violence, Death, Suggestive Themes, Light Alcohol/Tobacco Use, Trauma<br>
           <b>Length:</b> ~50k words<br>
-          <b>Status:</b> Completed <div class="progress">
-  <div class="progress-bar" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100%</div>
-</div>
+          <b>Status:</b> Completed {% include progress.html tag="The Snake Queen" total=14 %}
           <b>Synopsis:</b> It is a story of an unknown priestess who tries to make a pact with one of the powerful sky spirit animals, only to find out why nobody deals with the Dusk Serpent.
         <br>
           <p style="text-align: right; vertical-align: middle;"><a href="https://the-snake-queen.cfw.me/">Read on ComicFury</a>&nbsp;&nbsp;<b><a href="/stories/the-snake-queen/summary"><button class="button button-stories">Read here <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
@@ -34,9 +32,7 @@ ogdesc: A list of stories authored by Ypsilenna.
           <b>Genre:</b> Fantasy Dramedy<br>
           <b>Rating:</b> 16+<br>
           <b>Content Warnings:</b> Violence, Death, Alcohol/Tobacco Use, Trauma<br>
-          <b>Status:</b> Ongoing <div class="progress">
-  <div class="progress-bar" role="progressbar" style="width: 94%" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100">94%</div>
-</div>
+          <b>Status:</b> Ongoing {% include progress.html tag="Little Star and the City of Wonders" total=9 %}
           <b>Synopsis:</b> Lusstoni was just a wounded man who one day decided to leave everything behind and depart on a journey to forget about the pain. Everything was going according to the plan for about five minutes until a child adopted him against his will.
         <br>
           <p style="text-align: right"><a href="https://little-star-and-the-city-of-wonders.cfw.me/">Read on ComicFury</a>&nbsp;&nbsp;<b><a href="/stories/little-star-and-the-city-of-wonders/summary"><button class="button button-stories">Read here <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">

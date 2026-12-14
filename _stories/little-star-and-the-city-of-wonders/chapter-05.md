@@ -1,18 +1,16 @@
 ---
 layout: story-single
-title: 'Little Star and the City of Wonders: Chapter 5 - Salt and Berries'
-public-title: 'Chapter 5 - Salt and Berries'
+title: 'Chapter 5 - Salt and Berries'
 date: 2026-09-03 21:50:19 +01:00
 categories: [stories]
 tags: [Little Star and the City of Wonders] 
+series: [Little Star and the City of Wonders&#58;]
 receipt: In which Lusstoni and Omikraya look for food and accidentally find a person.
-rating: 16+
+rating: 16
 flags: Alcohol/Tobacco Addiction, Strong Language, Violence, 
 ogimage: /static/image/stories/LSCW-cover.webp
 ogdesc: In which Lusstoni and Omikraya look for food and accidentally find a person.
 summary: /stories/little-star-and-the-city-of-wonders/summary
-previousURL: /stories/little-star-and-the-city-of-wonders/chapter-04.html
-nextURL: /stories/little-star-and-the-city-of-wonders/chapter-06.html
 ---
 Lusstoni still felt under the weather from the events of the previous day. Omikraya, however, wasn't burdened by any particularly heavy emotion. She was sitting next to Lusstoni as he studied the plans of the castle once more.
 

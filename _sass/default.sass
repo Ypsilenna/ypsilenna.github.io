@@ -278,6 +278,8 @@ h1, h2, h3
 #latestblog-title svg
   color: #FFFFFF!important
 
+.blog-right
+  float: right
 
 #latestart-title
   height: 40px
@@ -339,6 +341,11 @@ h1, h2, h3
 #latestart-title4 a
   color: white
 
+.navbar .navbar-toggler
+  background-color: #f4f9fd
+  border-color: #f4f9fd
+  --bs-navbar-toggler-icon-bg: #{url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23333' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e")}
+  
 .unsighted
   border: 0
   clip: rect(1px, 1px, 1px, 1px)
@@ -667,6 +674,7 @@ h1, h2, h3
 
   > *
     width: 100%
+    text-align: left
 
 @media (min-width: 768px)
   .novel-left-sidebar > *
@@ -823,6 +831,29 @@ button[disabled]
   text-align: left!important
   width: 90%
   margin: auto
+
+.badge-13
+    color: #212529
+    background-color: #28a745
+.badge-16
+    color: #212529
+    background-color: #ffc107
+
+.badge-18
+    color: #212529
+    background-color: #dc3545
+
+.badge
+    display: inline-block
+    padding: .25em .4em
+    font-size: 75%
+    font-weight: 700
+    line-height: 1
+    text-align: center
+    white-space: nowrap
+    vertical-align: baseline
+    border-radius: .25rem
+    height: 15px
 
 .sensitive-block
   position: relative

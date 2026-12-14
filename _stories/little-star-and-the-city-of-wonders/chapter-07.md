@@ -1,18 +1,16 @@
 ---
 layout: story-single
-title: 'Little Star and the City of Wonders: Chapter 7 - Who is this man in a top hat?'
-public-title: 'Chapter 7 - Who is this man in a top hat?'
+title: 'Chapter 7 - Who is this man in a top hat?'
 date: 2026-10-13 19:50:19 +01:00
 categories: [stories]
 tags: [Little Star and the City of Wonders] 
+series: [Little Star and the City of Wonders&#58;]
 receipt: In which Lusstoni doesn't recognize himself.
-rating: 16+
+rating: 16
 flags: Alcohol/Tobacco Addiction, Death
 ogimage: /static/image/stories/LSCW-cover.webp
 ogdesc: In which Lusstoni doesn't recognize himself.
 summary: /stories/little-star-and-the-city-of-wonders/summary
-previousURL: /stories/little-star-and-the-city-of-wonders/chapter-06.html
-nextURL: /stories/little-star-and-the-city-of-wonders/chapter-08.html
 ---
 Standing among scattered tools and oily pieces of cloth, Lusstoni was making sure that his airship was ready to depart to Norath. He didn't expect to be this happy about going back home. Crescent Moon Isle gave him a real lesson about life.
 

@@ -1,17 +1,15 @@
 ---
 layout: story-single
-title: 'Little Star and the City of Wonders: Chapter 8 - Symbol of Belonging'
-public-title: 'Chapter 8 - Symbol of Belonging'
+title: 'Chapter 8 - Symbol of Belonging'
 date: 2026-11-29 19:50:19 +01:00
 categories: [stories]
-tags: [Little Star and the City of Wonders] 
+tags: [Little Star and the City of Wonders]
+series: [Little Star and the City of Wonders&#58;]
 receipt: In which Lusstoni gives Omikraya something important.
-rating: 16+
+rating: 16
 flags: Alcohol/Tobacco Addiction
 ogimage: /static/image/stories/LSCW-cover.webp
 ogdesc: In which Lusstoni gives Omikraya something important.
-summary: /stories/little-star-and-the-city-of-wonders/summary
-previousURL: /stories/little-star-and-the-city-of-wonders/chapter-07.html
 ---
 The city of Norath hovered above the wasteland, looking like a gleaming crown on the skull of a dead king. Beautiful, yet grim.
 

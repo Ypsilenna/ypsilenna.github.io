@@ -18,12 +18,12 @@ ogdesc: It is a collection of shirt stories about those who departed from this w
           </div>
     <div><img src="/static/image/stories/echoes-cover.webp" title="Echoes from Eternal Gardens cover image."></div>
 <hr>
-<h2 class="title">Chapters</h2>
+<center><h2 class="title">Chapters</h2></center>
 <ul>
    {% assign stories = site.stories | sort: "date" %}
     {% for story in stories %}
         {% if story.tags contains "Echoes from Eternal Gardens" %}
- <li><b><a href="{{ story.url }}">{{ story.public-title }} ({{ story.rating }})</a></b> - <i>{{ story.receipt }}</i></li>
+ <li><b><a href="{{ story.url }}#start">{{ story.title }} <span class="badge badge-{{ story.rating }}">{{ story.rating }}+</span></a></b> - <i>{{ story.receipt }}</i></li>
         {% endif %}
     {% endfor %}
 </ul>

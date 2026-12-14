@@ -12,20 +12,18 @@ ogdesc: Lusstoni was just a wounded man who one day decided to leave everything 
           <b>Genre:</b> Fantasy Dramedy<br>
         <b>Rating:</b> 16+<br>    
         <b>Content warnings:</b> Violence, Death, Alcohol/Tobacco Use, Trauma<br>
-                  <b>Status:</b> In progress <div class="progress">
-  <div class="progress-bar" role="progressbar" style="width: 94%" aria-valuenow="94" aria-valuemin="0" aria-valuemax="100">94%</div>
-</div>
+                  <b>Status:</b> In progress {% include progress.html tag="Little Star and the City of Wonders" total=9 %}
           <b>Synopsis:</b> Lusstoni was just a wounded man who one day decided to leave everything behind and depart on a journey to forget about the pain. Everything was going according to the plan for about five minutes until a child adopted him against his will.<br>
 
           </div>
     <div><img src="/static/image/stories/LSCW-cover.webp" title="Little Star and the City of Wonders cover image."></div>
 <hr>
-<h2 class="title">Chapters</h2>
+<center><h2 class="title">Chapters</h2></center>
 <ul>
    {% assign stories = site.stories | sort: "date" %}
     {% for story in stories %}
         {% if story.tags contains "Little Star and the City of Wonders" %}
- <li><b><a href="{{ story.url }}">{{ story.public-title }} ({{ story.rating }})</a></b> - <i>{{ story.receipt }}</i></li>
+ <li><b><a href="{{ story.url }}#start">{{ story.title }} <span class="badge badge-{{ story.rating }}">{{ story.rating }}+</span></a></b> - <i>{{ story.receipt }}</i></li>
         {% endif %}
     {% endfor %}
 </ul><hr>

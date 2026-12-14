@@ -13,26 +13,24 @@ ogdesc: It is a story of an unknown priestess who tries to make a pact with one 
         <b>Rating:</b> 16+<br>    
         <b>Content warnings:</b> Violence, Death, Suggestive Themes, Light Alcohol/Tobacco Use, Trauma<br>
         <b>Length:</b> ~50k words<br>
-        <b>Status:</b> Completed <div class="progress">
-  <div class="progress-bar" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">100%</div>
-</div>
+        <b>Status:</b> Completed {% include progress.html tag="The Snake Queen" total=14 %}
           <b>Synopsis:</b> It is a story of an unknown priestess who tries to make a pact with one of the powerful sky spirit animals, only to find out why nobody deals with the Dusk Serpent.<br>
 
           </div>
     <div><img src="/static/image/stories/tsq-2026-cover.webp" title="The Snake Queen cover image."></div>
 <hr>
-<h2 class="title">Chapters</h2>
+<center><h2 class="title">Chapters</h2></center>
 <ul>
    {% assign stories = site.stories | sort: "date" %}
     {% for story in stories %}
         {% if story.tags contains "The Snake Queen" %}
- <li><b><a href="{{ story.url }}">{{ story.public-title }} ({{ story.rating }})</a></b> - <i>{{ story.receipt }}</i></li>
+ <li><b><a href="{{ story.url }}#start">{{ story.title }} <span class="badge badge-{{ story.rating }}">{{ story.rating }}+</span></a></b> - <i>{{ story.receipt }}</i></li>
         {% endif %}
     {% endfor %}
 </ul><hr>
-<h2 class="title">Extras</h2><br>
+<center><h2 class="title">Extras</h2><br></center>
 <h3>Videos:</h3>
-<ul><li><b><a href="https://peertube.wtf/w/eoRvXU2gb9ug7d2VaCdXov">Storyboard: If Zephyr didn't resist on the watchtower (Spoilers)</a></b></li></ul>
+<ul><li><b><a href="https://spectra.video/w/4yVCiDHoZoxLZEhWzFswpC">Storyboard: If Zephyr didn't resist on the watchtower (Spoilers)</a></b></li></ul>
 </div></div>
 
 {% include colormode.html %}

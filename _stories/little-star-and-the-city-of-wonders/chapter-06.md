@@ -1,18 +1,16 @@
 ---
 layout: story-single
-title: 'Little Star and the City of Wonders: Chapter 6 - The Core of Our Problems'
-public-title: 'Chapter 6 - The Core of Our Problems'
+title: 'Chapter 6 - The Core of Our Problems'
 date: 2026-10-11 21:50:19 +01:00
 categories: [stories]
 tags: [Little Star and the City of Wonders] 
+series: [Little Star and the City of Wonders&#58;]
 receipt: In which Lusstoni and Omikraya finally find the secret chamber.
-rating: 16+
+rating: 16
 flags: Alcohol/Tobacco Addiction, Violence, Death
 ogimage: /static/image/stories/LSCW-cover.webp
 ogdesc: In which Lusstoni and Omikraya finally find the secret chamber.
 summary: /stories/little-star-and-the-city-of-wonders/summary
-previousURL: /stories/little-star-and-the-city-of-wonders/chapter-05.html
-nextURL: /stories/little-star-and-the-city-of-wonders/chapter-07.html
 ---
 Lusstoni got up unusually early for him. Omikraya was still asleep, so he decided to take his tools and begin searching for the things they needed to deactivate the core.
 
