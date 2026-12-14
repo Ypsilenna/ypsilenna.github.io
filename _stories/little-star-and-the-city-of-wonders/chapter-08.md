@@ -10,6 +10,7 @@ rating: 16
 flags: Alcohol/Tobacco Addiction
 ogimage: /static/image/stories/LSCW-cover.webp
 ogdesc: In which Lusstoni gives Omikraya something important.
+summary: /stories/little-star-and-the-city-of-wonders/summary
 ---
 The city of Norath hovered above the wasteland, looking like a gleaming crown on the skull of a dead king. Beautiful, yet grim.
 
