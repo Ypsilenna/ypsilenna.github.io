@@ -12,7 +12,7 @@ ogdesc: A collection of doodles.
     {% assign artworks = site.artworks | sort: "stamp" %}
     {% for artwork in artworks %}
         {% if artwork.categories contains "doodles" %}
-            <div class="artworks-item">
+            <div class="hover-scale"><div class="artworks-item">
                 <a data-magnify="gallery" data-src="{{ artwork.cover }}"  data-permalink="{{ artwork.url }}" data-caption="{{ artwork.title }}" data-group="a" href="{{ artwork.cover }}">
                     <img src="/static/image/blank.png" data-echo="{{ artwork.thumbnail }}" alt="{{ artwork.alt }}" title="{{ artwork.title }}">
                 </a>
@@ -21,7 +21,7 @@ ogdesc: A collection of doodles.
                         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-three-dots" viewBox="0 0 16 16">
   <path d="M3 9.5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3"/>
 </svg>
-                    </a>
+                    </a></div>
                 </div>
             </div>
         {% endif %}
