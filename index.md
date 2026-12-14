@@ -146,7 +146,7 @@ ogdesc: Welcome to Court of Gloomvale, the creative space of Ypsilenna! You can 
 <ul><br>
    {% assign stories = site.stories | sort: "date" | where_exp: "item", "item.categories contains 'stories'" | reverse %}
    {% for story in stories limit: 3 %}
- <li><b><a href="{{ story.url }}">{{ story.series }} {{ story.title }} <span class="badge badge-{{ story.rating }}">{{ story.rating }}+</span></a></b></li>
+ <li><b><a href="{{ story.url }}#start">{{ story.series }} {{ story.title }} <span class="badge badge-{{ story.rating }}">{{ story.rating }}+</span></a></b></li>
     {% endfor %}
 </ul><br>
 </div>
