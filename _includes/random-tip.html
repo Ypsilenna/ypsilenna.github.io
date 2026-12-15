@@ -1,0 +1,12 @@
+<div class="random-tip">
+  <span id="random-tip-text">{{ site.data.tips | first }}</span>
+</div>
+<script>
+  (function () {
+    var tips = {{ site.data.tips | jsonify }};
+    var el = document.getElementById("random-tip-text");
+    if (el && tips.length) {
+      el.textContent = tips[Math.floor(Math.random() * tips.length)];
+    }
+  })();
+</script>
