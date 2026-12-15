@@ -78,18 +78,18 @@ ogdesc: Welcome to Court of Gloomvale, the creative space of Ypsilenna! You can 
         <h3>About me</h3>
     </div>
     <div id="latestblog2">
-    
     <div id="sector3">
     <div id="sector3-left">
-    <div class="sector3-justify"><p>I'm a person who draws and writes, this is my personal website as you can see. In '94 I was 0 years old because I was born. I am originally from Poland but I currently live in Spain. I'm allergic to the modern web, so I am most likely to be found on some obscure small sites and Mastodon.<br><br>
+    <div class="sector3-justify"><p>This is <b>Ypsilenna Gloomvale</b>, the ill-fated storyteller, but also a person who draws. This humble(?) space is my personal website, as you can see. In '94 I was 0 years old because I was born. Where? You may ask. I spawned in Poland, but I set my hearthstone in Spain. I'm allergic to the modern web, but I also have a personal beef with custom cursors. Hard is the life of me.<br><br>
     <b>Commissions</b>: 🔴 Closed<br>
     <b>Trades</b>: 🟢 Open<br>
     <b>Requests</b>: 🔴 Closed<br>
-    <b>Collabs:</b> 🟡 Ask<br><br>
-    <b>Disclaimer</b>: I don't really use Discord anymore. If someone reaches out to you claiming they are me, it probably isn't me. Always reference this website before interacting with them.</p><br></div>
+    <b>Collabs:</b> 🟡 Ask</p><br><h3>What is Gloomvale?</h3>
+Gloomvale is a dark land between the physical realm and the realm of the fae. The Court of Gloomvale is a group of misfits who judge whether travelers are worthy to pass through or not. One thing is for sure: nobody ever stays in Gloomvale for long.<br>
+        <p style="text-align: center">🌺🌺🌺</p></div>
 
 <div id="sector3-image"><img src="/static/image/author-frontpage.webp" alt="Photo of the author. It's a black-haired woman holding World-of-Warcraft-themed plushies."></div></div>
-<br>
+<hr>
             </div>       <h3>My interests</h3>
 <div class="interests-bar">🎨 Hobbies/Interests<hr>
 <p>Art (both making and viewing), writing, video games (buying and playing, believe me, these are two separate hobbies, haha), learning languages, designing.</p></div><br>
@@ -103,9 +103,7 @@ ogdesc: Welcome to Court of Gloomvale, the creative space of Ypsilenna! You can 
 <p>I have a new favorite game every five minutes, so I am not going to go through the hassle of updating this page every time the raffle machine points at a new title. I like RPGs, cozy games, shooting games, simulators, strategy games, dating sims (sometimes, but they must be funny), point-and-click games... Just check out my <a href="https://steamcommunity.com/id/ypsilenna/" target="_blank">Steam profile.</a> &nbsp;</p></div><br>
 <div class="interests-bar">🐈 Favorite Animal<hr>
 <p>Capybara and chameleon. &nbsp;</p></div><br>
- <div class="sector3-footer"><h1>What is Gloomvale?</h1>
-        Gloomvale is a dark area between the physical realm and the realm of the fae. The Court of Gloomvale is a group of misfits who judge whether travelers are worthy to pass through or not. One thing is for sure: nobody ever stays in Gloomvale for long.<br>
-        <p style="text-align: center">🌺🌺🌺</p></div></div>
+</div>
         </div>
 <br>
 <div id="sector2">
