@@ -110,7 +110,7 @@ Swimming, rain, water in general, responsibilities, wasps
       <details open>
         <summary><b>Relationships/Ties</b></summary>
         <p>
-     <b>[<a href="/characters/Rallosameer">Rallosameer</a>]</b> Her partner in the new council.<br>
+     <b>[<a href="/characters/rallosameer">Rallosameer</a>]</b> Her partner in the new council.<br>
      <b>[<a href="/characters/saahrimei">Saahrimei</a>] </b>Future close friend.<br>
      <b>[<a href="/characters/xivaillon">Xivaillon</a>] </b>Her co-counilor.<br>
      <b>[<a href="/characters/zethareshmi">Zethareshmi</a>] </b>Her co-counilor.<br>
