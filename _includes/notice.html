@@ -1,0 +1,18 @@
+<div class="notice" id="notice-{{ include.id }}" role="note" aria-label="{{ include.title }}">
+  <strong>{{ include.title }}</strong>
+  {{ include.text | markdownify }}
+  <button type="button" class="notice-close">Got it (hide this)</button>
+</div>
+<script>
+  (function () {
+    var box = document.getElementById("notice-{{ include.id }}");
+    var key = "notice-dismissed:{{ include.id }}";
+    try {
+      if (localStorage.getItem(key)) { box.hidden = true; return; }
+    } catch (e) {}
+    box.querySelector(".notice-close").addEventListener("click", function () {
+      box.hidden = true;
+      try { localStorage.setItem(key, "1"); } catch (e) {}
+    });
+  })();
+</script>

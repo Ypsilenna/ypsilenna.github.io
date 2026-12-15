@@ -24,6 +24,8 @@ layout: default
       <div class="content">
         <a data-magnify="gallery" data-src="" data-caption="{{ page.title }}" href="{{ page.cover }}">
           <img src="{{ page.cover }}" alt="" class="pixel-shrink"></a><br><br>
+        {% assign group = site.artworks | where_exp: "a", "a.path contains '/pixelart/'" | sort: "date" %}
+        {% include art-nav.html items=group %}
         <h3> Author's note</h3>
         <hr>{{ content }}<br>
         <h3>Like and support</h3>

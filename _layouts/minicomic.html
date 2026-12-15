@@ -26,11 +26,15 @@ layout: default
       <div class="content">
         <a data-magnify="gallery" data-src="" data-caption="{{ page.title }}" data-group="a" href="{{ page.cover }}">
           <img src="{{ page.cover }}" alt=""></a><br><br>
+        {% assign prefix = page.path | split: "/" | last | split: "-" | first %}
+        {% assign search = "/minicomics/" | append: prefix | append: "-" %}
+        {% assign group = site.artworks | where_exp: "a", "a.path contains search" | sort: "path" %}
+        {% include art-nav.html items=group %}
         <h3> Author's note</h3>
         <hr>{{ content }}<br>
         <h3>Like and support</h3>
-      <button class="iine-button" data-icon="thumbs_up" aria-hidden="true">
-      </button>
+        <button class="iine-button" data-icon="thumbs_up" aria-hidden="true">
+        </button>
         <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script>
         <script
           type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#5370cf', 'E1E268WX'); kofiwidget2.draw();</script>

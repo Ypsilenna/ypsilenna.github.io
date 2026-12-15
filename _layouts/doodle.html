@@ -2,10 +2,10 @@
 layout: default
 ---
 <div class="return-link"><a href="/doodles"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
-        fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
-        <path
-          d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
-      </svg> Doodles</a></div>
+      fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+      <path
+        d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z" />
+    </svg> Doodles</a></div>
 <div class="post">
   <h1 class="title">{{ page.title }}</h1>
 
@@ -23,11 +23,13 @@ layout: default
       <div class="content">
         <a data-magnify="gallery" data-src="" data-caption="{{ page.title }}" data-group="a" href="{{ page.cover }}">
           <img src="{{ page.cover }}" alt=""></a><br><br>
+        {% assign group = site.artworks | where_exp: "a", "a.path contains '/doodles/'" | sort: "date" %}
+        {% include art-nav.html items=group %}
         <h3> Author's note</h3>
         <hr>{{ content }}<br>
         <h3>Like and support</h3>
-      <button class="iine-button" data-icon="thumbs_up" aria-hidden="true">
-      </button>
+        <button class="iine-button" data-icon="thumbs_up" aria-hidden="true">
+        </button>
         <script type='text/javascript' src='https://storage.ko-fi.com/cdn/widget/Widget_2.js'></script>
         <script
           type='text/javascript'>kofiwidget2.init('Support me on Ko-fi', '#5370cf', 'E1E268WX'); kofiwidget2.draw();</script>
