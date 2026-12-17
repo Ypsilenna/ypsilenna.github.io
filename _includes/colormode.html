@@ -25,8 +25,6 @@ toggleBtn.addEventListener("click", () => {
   localStorage.setItem("theme", newTheme);
 });
 
-// Watch for new content being added to the page (e.g. infinite scroll)
-// and re-color it with whatever the current theme is.
 const themeObserver = new MutationObserver(() => {
   const currentTheme = document.body.getAttribute("data-theme");
   if (currentTheme) {
