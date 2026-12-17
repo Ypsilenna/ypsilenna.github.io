@@ -107,15 +107,9 @@ Bamieh the camel, being excluded
         <summary><b>Relationships/Ties</b></summary>
         <p>
      <b>[<a href="/characters/raajimera">Raajimera the Snake Queen</a>]</b> Best friend<br>
-     <b>[Raa, Spirit of Dusk]</b> Best friend (somehow)<br>
-    <div class="spoiler-block" id="spoiler-1"><div class="spoiler-content"><b>[<a href="/characters/zephyr">Zephyr of the Howling Pass</a>] </b> Husband of Feng's best friend.</div>
-  <div class="spoiler-overlay" onclick="document.getElementById('spoiler-1').classList.add('revealed')">
-    <button>Spoiler</button>
-  </div>
-</div>
-        </p>
-      </details>
-<br>
+     <b>[Raa, Spirit of Dusk]</b> Best friend (somehow)<div class="spoiler-center"><div class="spoiler-block" id="spoiler-1"><div class="spoiler-content"><b>[<a href="/characters/zephyr">Zephyr of the Howling Pass</a>]</b>Husband of Feng's best friend.</div>
+  <div class="spoiler-overlay" onclick="document.getElementById('spoiler-1').classList.add('revealed')"><button>Spoiler</button></div></div>
+</div></p></details><br>
       <details open>
         <summary><b>Trivia</b></summary>
         <p>

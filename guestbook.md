@@ -5,7 +5,7 @@ ogimage: /static/image/blank.png
 ogdesc: Guestbook of Court of Gloomvale.
 ---
 <div class="novel-container">
-    <h1 class="title">Welcome to my guestbook!</h1>
+    <h1 class="title">Welcome to my guestbook!</h1><br>
 <div class="alert alert-warning" role="alert">
   The entries in this guestbook are manually verified.
 </div>
