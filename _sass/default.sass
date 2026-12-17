@@ -16,7 +16,10 @@ html
   scroll-behavior: smooth
   container-type: scroll-state
   container-name: scroller
-  scrollbar-color: #7b6cd9 #63346a
+
+@supports not (-moz-appearance: none)
+  html
+    scrollbar-color: #AACAFD #63346a
 
 hr
   margin: auto!important
