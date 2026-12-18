@@ -1360,6 +1360,36 @@ body[data-theme="dark"] .speech-bubble:after
 .wiki-article
   margin-top: 10px
 
+#article
+  font-size: calc(1em * var(--reader-scale, 1))
+
+  @media (min-width: 900px)
+    font-size: calc(1.23em * var(--reader-scale, 1))
+    max-width: calc(var(--reader-width, 75) * 1ch)
+    margin-inline: auto
+
+#width-narrower, #width-wider
+  @media (max-width: 899px)
+    display: none
+  
+.reader-controls svg
+  stroke: #5370cf
+  stroke-width: 1
+
+.reader-controls button
+  padding: 5px 10px
+  color: #5370cf
+  border: 1.5px solid #d0d8ef
+
+body[data-theme="dark"] .reader-controls svg
+  stroke: #92abff
+  stroke-width: 1
+
+body[data-theme="dark"] .reader-controls button
+    border: 1.5px solid #07080a
+    background: #333
+    color: #92abff
+
 /* ── Collapsible sections ── */
   details
     margin-bottom: 1.25rem

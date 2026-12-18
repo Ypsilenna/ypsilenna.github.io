@@ -41,10 +41,30 @@ layout: default
       <div class="progress-label"></div>
       <progress></progress>
     </div>
-  </div><br><br>
+  </div><br>
+  <div class="metadata"><div class="reader-controls">
+  <button type="button" id="text-smaller" aria-label="Smaller text" class="controls-smaller" title="Make the text smaller"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-zoom-out" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11M13 6.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0"/>
+  <path d="M10.344 11.742q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1 6.5 6.5 0 0 1-1.398 1.4z"/>
+  <path fill-rule="evenodd" d="M3 6.5a.5.5 0 0 1 .5-.5h6a.5.5 0 0 1 0 1h-6a.5.5 0 0 1-.5-.5"/>
+</svg></button>
+  <button type="button" id="text-larger" aria-label="Larger text" class="controls-bigger" title="Make the text bigger"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-zoom-in" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M6.5 12a5.5 5.5 0 1 0 0-11 5.5 5.5 0 0 0 0 11M13 6.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0"/>
+  <path d="M10.344 11.742q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1 6.5 6.5 0 0 1-1.398 1.4z"/>
+  <path fill-rule="evenodd" d="M6.5 3a.5.5 0 0 1 .5.5V6h2.5a.5.5 0 0 1 0 1H7v2.5a.5.5 0 0 1-1 0V7H3.5a.5.5 0 0 1 0-1H6V3.5a.5.5 0 0 1 .5-.5"/>
+</svg></button>
+  <button type="button" id="width-narrower" aria-label="Narrower text column" class="controls-narrower" title="Make the column narrower"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrows-collapse-vertical" viewBox="0 0 16 16">
+  <path d="M8 15a.5.5 0 0 1-.5-.5v-13a.5.5 0 0 1 1 0v13a.5.5 0 0 1-.5.5M0 8a.5.5 0 0 1 .5-.5h3.793L3.146 6.354a.5.5 0 1 1 .708-.708l2 2a.5.5 0 0 1 0 .708l-2 2a.5.5 0 0 1-.708-.708L4.293 8.5H.5A.5.5 0 0 1 0 8m11.707.5 1.147 1.146a.5.5 0 0 1-.708.708l-2-2a.5.5 0 0 1 0-.708l2-2a.5.5 0 0 1 .708.708L11.707 7.5H15.5a.5.5 0 0 1 0 1z"/>
+</svg></button>
+  <button type="button" id="width-wider" aria-label="Wider text column" class="controls-wider" title="Make the column wider"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrows-expand-vertical" viewBox="0 0 16 16">
+  <path d="M8 15a.5.5 0 0 1-.5-.5v-13a.5.5 0 0 1 1 0v13a.5.5 0 0 1-.5.5M.146 8.354a.5.5 0 0 1 0-.708l2-2a.5.5 0 1 1 .708.708L1.707 7.5H5.5a.5.5 0 0 1 0 1H1.707l1.147 1.146a.5.5 0 0 1-.708.708zM10 8a.5.5 0 0 1 .5-.5h3.793l-1.147-1.146a.5.5 0 0 1 .708-.708l2 2a.5.5 0 0 1 0 .708l-2 2a.5.5 0 0 1-.708-.708L14.293 8.5H10.5A.5.5 0 0 1 10 8"/>
+</svg></button>
+  <button type="button" id="reader-reset" title="Restore the original settings">Reset</button>
+</div></div><br>
   <div class="novel-container">
     <div class="content">
-      <article id="article">{{ content }}</article><br><br>
+      
+      <article id="article" class="article-blog">{{ content }}</article><br><br>
       <h3>Like and support</h3>
       <button class="iine-button" data-icon="thumbs_up" aria-hidden="true">
       </button>
@@ -66,3 +86,33 @@ layout: default
 <div class="giscus"></div>
 
 {% include comments.html %}
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var scale = 1, width = 75;
+
+  try {
+    scale = parseFloat(localStorage.getItem('reader-scale')) || 1;
+    width = parseFloat(localStorage.getItem('reader-width')) || 75;
+  } catch (e) {}
+
+  function apply() {
+    root.style.setProperty('--reader-scale', scale);
+    root.style.setProperty('--reader-width', width);
+    try {
+      localStorage.setItem('reader-scale', scale);
+      localStorage.setItem('reader-width', width);
+    } catch (e) {}
+  }
+  function clamp(v, min, max) { return Math.min(max, Math.max(min, v)); }
+
+  document.getElementById('text-smaller').onclick  = function () { scale = clamp(+(scale - 0.1).toFixed(2), 0.8, 1.6); apply(); };
+  document.getElementById('text-larger').onclick   = function () { scale = clamp(+(scale + 0.1).toFixed(2), 0.8, 1.6); apply(); };
+  document.getElementById('width-narrower').onclick = function () { width = clamp(width - 5, 45, 100); apply(); };
+  document.getElementById('width-wider').onclick    = function () { width = clamp(width + 5, 45, 100); apply(); };
+  document.getElementById('reader-reset').onclick   = function () { scale = 1; width = 75; apply(); };
+
+  apply();
+})();
+</script>
