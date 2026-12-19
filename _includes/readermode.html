@@ -4,27 +4,30 @@
 
 <script>
 $(document).ready(function () {
-    const win = $(window);
-    const doc = $(document);
-    const progressBar = $('progress');
-    const progressLabel = $('.progress-label');
-    const setValue = () => win.scrollTop();
-    const setMax = () => doc.height() - win.height();
-    const setPercent = () => Math.round(win.scrollTop() / (doc.height() - win.height()) * 100);
+  const win = $(window);
+  const doc = $(document);
+  const progressBar = $('progress');
+  const progressLabel = $('.progress-label');
 
-    progressLabel.text(setPercent() + '%');
-    progressBar.attr({ value: setValue(), max: setMax() });
+  function update() {
+    const max = doc.height() - win.height();
+    const pct = max > 0
+      ? Math.min(100, Math.max(0, win.scrollTop() / max * 100))
+      : 0;
+    progressLabel.text(Math.round(pct) + '%');
+    progressBar.attr({ value: pct, max: 100 });
+  }
 
-    doc.on('scroll', () => {
-      progressLabel.text(setPercent() + '%');
-      progressBar.attr({ value: setValue() });
-    });
+  update();
+  doc.on('scroll', update);
+  win.on('resize load', update);
 
-    win.on('resize', () => {
-      progressLabel.text(setPercent() + '%');
-      progressBar.attr({ value: setValue(), max: setMax() });
-    })
-  });</script>
+  // re-measure when the chapter's height changes (font size, width, late images)
+  const article = document.getElementById('article');
+  if (article && window.ResizeObserver) {
+    new ResizeObserver(update).observe(article);
+  }
+});</script>
 
 <script>
 function readingTime() {
