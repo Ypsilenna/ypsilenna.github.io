@@ -7,7 +7,7 @@ tags: [Little Star and the City of Wonders]
 series: [Little Star and the City of Wonders&#58;]
 receipt: In which Lusstoni and Omikraya look for food and accidentally find a person.
 rating: 16
-flags: Alcohol/Tobacco Addiction, Strong Language, Violence, 
+flags: Alcohol/Tobacco Addiction, Strong Language, Violence
 ogimage: /static/image/stories/LSCW-cover.webp
 ogdesc: In which Lusstoni and Omikraya look for food and accidentally find a person.
 summary: /stories/little-star-and-the-city-of-wonders/summary
