@@ -131,7 +131,7 @@ Gloomvale is a dark land between the physical realm and the realm of the fae. Th
 {% for thought in thoughts limit: 1 %}
     <div>
       {{ thought.content }}
-       <p style="text-align: right; margin-bottom: -3px;"><small><b>Mood:</b> {{ thought.moods }} <b>Date:</b> <i><time datetime="{{ thought.date }}">{{ thought.date | date: "%B %d, %Y" }}</time></i></small></P>
+       <p style="text-align: right; margin-bottom: -3px;" ><small><b>Mood:</b> {{ thought.moods }} <b>Date:</b> <i><time datetime="{{ thought.date }}">{{ thought.date | date: "%B %d, %Y" }}</time></i></small></P>
     </div>
     {% endfor %}
     </div>
