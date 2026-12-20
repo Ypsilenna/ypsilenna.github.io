@@ -276,7 +276,7 @@ King Callum smiled in a sinister way, revealing two rows of white pointy teeth.
 
 Straining the words through his teeth, the man threw the artifact to the ground with the power of all the feelings he repressed until that day, shattering the core violently into a thousand pieces.
 
-In that very second, King Callum understood what had transpired and desperately threw himself toward Lusstoni, jumping above the water.
+In that very second, King Callum understood what had transpired and desperately threw himself toward Lusstoni, jumping above the water in the final surge of adrenaline.
 
 The man thought he couldn't dodge the attack on time, yet a rusty knife cut the air in front of him and pierced the beast's body, causing the Cursed King to fall to the ground.
 
