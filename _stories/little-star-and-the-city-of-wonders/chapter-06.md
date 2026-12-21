@@ -276,7 +276,7 @@ King Callum smiled in a sinister way, revealing two rows of white pointy teeth.
 
 Straining the words through his teeth, the man threw the artifact to the ground with the power of all the feelings he repressed until that day, shattering the core violently into a thousand pieces.
 
-In that very second, King Callum understood what had transpired and desperately threw himself toward Lusstoni, jumping above the water.
+In that very second, King Callum understood what had transpired and desperately threw himself toward Lusstoni, jumping above the water in the final surge of adrenaline.
 
 The man thought he couldn't dodge the attack on time, yet a rusty knife cut the air in front of him and pierced the beast's body, causing the Cursed King to fall to the ground.
 
@@ -366,9 +366,9 @@ The man put his tools on the ground.
 
 Ivi approached him from behind a wall. Lusstoni wouldn't admit how happy he was to see the hermit again.
 
-"How did you destroy the core without touching it?" Ivi asked without hiding his curiosity.
+"How did you destroy the core? Did you pick it up?" Ivi asked, not hiding his curiosity. "That would be rather unwise. A golden gauntlet only protects your skin while you're draining the core's magic, but its raw condensed power could still seep through it if held for too long."
 
-"He only has one arm," Omikraya said gloomily.
+"He threw it to the ground, but he's alright because he only has one arm," Omikraya said gloomily.
 
 "What?" Ivi was confused. "I can see two."
 

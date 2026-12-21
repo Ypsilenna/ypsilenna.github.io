@@ -1,6 +1,6 @@
 ---
 layout: character
-title: "Princess Omikraya of the Crescent Moon Isle" 
+title: "Princess Omikraya of Crescent Moon Isle" 
 shortname: Princess Omikraya
 categories: [oc]
 tags: [complete] 
@@ -43,7 +43,7 @@ role: Deuteragonist
           </tr>
           <tr>
             <th>Age</th>
-            <td>10</td>
+            <td>9 years and 7 months</td>
           </tr>
           <tr>
             <th>Gender</th>
@@ -68,7 +68,7 @@ role: Deuteragonist
 
       <!-- Lead paragraph (always visible, outside any collapsible) -->
       <div class="article-lead">
-      <b>Princess Omikraya</b> is the firstborn daughter of King of the Crescent Moon Isle and one of the maidens of goddess Omikraya. <br>
+      <b>Princess Omikraya</b> is the first daughter of King of Crescent Moon Isle and one of the maidens of goddess Omikraya. <br>
       After her father went insane from holding on to the magic core given to him by the blind goddess of stars, her mother gave her life to put her daughter on a ship that will take her away from the isle. The girl then finds an orchard and decides to move into it, much to the dismay of the owners.<br><br>
       </div>
 
