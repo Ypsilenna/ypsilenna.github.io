@@ -302,7 +302,7 @@ Lusstoni grimaced. He had the feeling that getting out of this place was close t
 
 "Why would I do that?"
 
-"You could direct it at the artifact, and its power will start flowing toward the crystal, effectively weakening the core," Ivi said. "You will just have to remember to hold it through something to avoid contacting the divine magic."
+"You could point it at the artifact, and its power will start flowing toward the crystal, effectively weakening the core," Ivi said. "You will just have to remember not to touch it with your bare skin to avoid contacting the divine magic."
 
 "Wait, wait, wait," Lusstoni stopped the hermit. "You want me to go there and risk my life and sanity like that, but... are you even sure it works? Where are you in this plan?"
 
