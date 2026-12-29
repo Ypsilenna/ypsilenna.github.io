@@ -36,6 +36,7 @@ role: Deuteragonist/Protagonist
           <tr>
             <th>Also known as</th>
             <td>Feng <br>(by everyone)</td>
+            <td>Fang <br>(birth name)</td>
           </tr>
           <tr>
             <th>Species</th>
