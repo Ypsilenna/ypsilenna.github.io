@@ -140,7 +140,7 @@ Gloomvale is a dark land between the physical realm and the realm of the fae. Th
         <div id="sector2-right"><br>
 <div id="latestart-title4">
     <h3><a href="/stories#literature" title="Load all literature">Latest Literature Updates</a></h3></div>
-<br><div class="squeeze">
+<br><div class="squeeze-front">
 <ul><br>
    {% assign stories = site.stories | sort: "date" | where_exp: "item", "item.categories contains 'stories'" | reverse %}
    {% for story in stories limit: 3 %}
